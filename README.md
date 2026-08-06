@@ -8,7 +8,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a 5th semester B.Tech CSE student at Lovely Professional University, specializing in AI & ML (CGPA: 7.59). I spend most of my time building projects that sit right at the crossroads of web development and machine learning — whether that's an eCommerce platform with a full payment pipeline, a crop disease detector, or a job market analyzer. I genuinely enjoy the process of turning raw ideas into working software, and I'm always looking for ways to make what I build faster, smarter, and more useful.
+I'm a 7th semester B.Tech CSE student at Lovely Professional University, specializing in AI & ML (CGPA: 7.65). I spend most of my time building projects that sit right at the crossroads of web development and machine learning — whether that's an eCommerce platform with a full payment pipeline, a crop disease detector, or a job market analyzer. I genuinely enjoy the process of turning raw ideas into working software, and I'm always looking for ways to make what I build faster, smarter, and more useful.
 
 ---
 
